@@ -1,16 +1,70 @@
-## Hi there 👋
+# Hi, I'm Marius 👋
 
-<!--
-**TheBigMemph/TheBigMemph** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the founder of **Schneiderelli** and work as a **BI Architect** with a passion for building software that turns complex business data into products people actually use.
 
-Here are some ideas to get you started:
+I enjoy connecting business, data and software engineering to create solutions that are scalable, maintainable and genuinely useful.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Current Focus
+
+- AI-powered business applications
+- Sales Intelligence
+- Business Intelligence & Analytics
+- Data Platform Architecture
+- Full Stack Development
+- Automation & Integrations
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+
+TypeScript • JavaScript • SQL • Python
+
+**Frontend**
+
+SvelteKit • Svelte 5 • HTML • CSS
+
+**Backend**
+
+Node.js • REST APIs • Azure Functions
+
+**Data**
+
+Azure SQL • SQL Server • Power BI • ETL • Data Warehousing
+
+**Infrastructure**
+
+Azure • Docker • GitLab CI/CD • GitHub Actions
+
+---
+
+## 💡 What I like building
+
+- Modern internal business applications
+- BI platforms that people actually enjoy using
+- AI assistants for real business scenarios
+- Clean architectures
+- Developer tooling
+- Automation that removes repetitive work
+
+---
+
+## 📌 Featured Projects
+
+- 🚀 AI Sales Intelligence Platform
+- 📊 Business Intelligence Interface
+- 🤖 AI-powered customer pitch generation
+- 🧠 Knowledge-driven business applications
+
+---
+
+## 🤝 Let's connect
+
+If you're interested in Business Intelligence, AI, modern web development or data architecture, feel free to connect or have a look around my repositories.
+
+---
+
+> *Building software that creates business value.*
